@@ -81,6 +81,7 @@
 - [jupyter-notebook](#jupyter-notebook)
 - [knowledge-graph](#knowledge-graph)
 - [language](#language)
+- [large-language-models](#large-language-models)
 - [library](#library)
 - [llm](#llm)
 - [lua](#lua)
@@ -563,6 +564,10 @@
 ## language 
 
 - [modular/modular](https://github.com/modular/modular) - The Modular Platform (includes MAX & Mojo)
+
+## large-language-models 
+
+- [neuml/txtai](https://github.com/neuml/txtai) - 💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows
 
 ## library 
 
