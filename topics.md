@@ -141,6 +141,7 @@
 - [typescript](#typescript)
 - [ui](#ui)
 - [vibe-coding](#vibe-coding)
+- [video-generation](#video-generation)
 - [vim](#vim)
 - [visualization](#visualization)
 - [vue](#vue)
@@ -997,6 +998,10 @@
 ## vibe-coding 
 
 - [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) - Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini C
+
+## video-generation 
+
+- [latent-spaces/brag](https://github.com/latent-spaces/brag) - You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.
 
 ## vim 
 
